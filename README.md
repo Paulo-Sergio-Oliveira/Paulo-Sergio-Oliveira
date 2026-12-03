@@ -65,9 +65,9 @@ I am a Software Engineering undergraduate at the **Federal University of Ceará 
 
 ### 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-sergio-vieira-oliveira-695200281/?locale=pt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paulo-sergio-dev/?locale=pt)
 [![Gmail](https://img.shields.io/badge/Email-DC2626?style=for-the-badge&logo=gmail&logoColor=white)](mailto:paulosergiooliveira113@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://YOUR_VERCEL_LINK.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-one-peach-51.vercel.app/)
 
 ---
 
